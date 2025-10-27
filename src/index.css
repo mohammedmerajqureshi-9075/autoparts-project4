@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0d0d0d;
+  color: #ffffff;
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(229, 9, 20, 0.5);
+  }
+
+  .glow-effect {
+    box-shadow: 0 0 20px rgba(229, 9, 20, 0.3);
+  }
+
+  .metallic-gradient {
+    background: linear-gradient(135deg, #2e2e2e 0%, #1a1a1a 50%, #2e2e2e 100%);
+  }
+
+  .red-gradient {
+    background: linear-gradient(135deg, #e50914 0%, #b00710 100%);
+  }
+}
